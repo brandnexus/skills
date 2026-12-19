@@ -1,0 +1,16 @@
+{
+  "name": "marketing-stack-skills",
+  "owner": { "name": "Pedro Laboy" },
+  "metadata": {
+    "description": "Free skills for marketing teams that use Claude with HubSpot, Canva, Meta and Salesforce.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "marketing-stack",
+      "source": "./plugins/marketing-stack",
+      "description": "Brand voice builder plus four marketing jobs: webinar follow-up in HubSpot, campaign brief to Canva designs, Meta ad refresh, and Salesforce audience and content.",
+      "version": "1.0.0"
+    }
+  ]
+}

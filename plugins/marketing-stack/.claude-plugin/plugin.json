@@ -1,0 +1,9 @@
+{
+  "name": "marketing-stack",
+  "displayName": "Marketing Stack",
+  "version": "1.0.0",
+  "description": "Brand voice builder plus four marketing jobs: webinar follow-up in HubSpot, campaign brief to Canva designs, Meta ad refresh, and Salesforce audience and content. Every write action stays a draft or paused until a person approves it.",
+  "author": { "name": "Pedro Laboy" },
+  "license": "MIT",
+  "keywords": ["marketing", "brand voice", "hubspot", "canva", "meta ads", "salesforce"]
+}
