@@ -18,8 +18,9 @@ Every skill leaves its work as a draft or paused. A person reviews, sends, publi
 
 **Option 1: add this repo as a marketplace (Claude desktop app)**
 1. Open **Plugins** in the sidebar (older layouts: **Customize**, then **Plugins**).
-2. Choose **Add**, then **Add marketplace**, and enter `brandnexus/skills`.
-3. Install **marketing-stack**.
+2. Choose **Add**, then **Add marketplace**, then **Add from a repository**.
+3. Enter `brandnexus/skills` and click **Sync**.
+4. Install **Marketing Stack**.
 
 **Option 2: upload the zip**
 Download `marketing-stack.zip` from the Releases page. In Claude, open **Plugins**, choose **Add**, then **Upload plugin**, and pick the file.
@@ -35,7 +36,7 @@ Team and Enterprise admins can also add this repo or the zip under **Organizatio
 2. **Build your brand voice first.** Run the brand-voice skill, then have your brand lead approve the guide. Every other skill uses it.
 3. **Connect only the tools you use.** Search for HubSpot, Canva and Salesforce on Claude's Plugins page. Meta's official Ads MCP server is added as a custom connector.
 4. **Use the right account.** Connect each tool with an account that only has the access the job needs, not an admin login.
-5. **Turn on approvals.** On each connector's Permissions in Claude, set every tool that writes, sends or publishes to **Always ask**. On Team and Enterprise plans, owners control this for the organization.
+5. **Turn on approvals.** On each connector's Permissions tab in Claude, set every tool that writes, sends or publishes to **Always ask**. Needs approval is skipped in Auto mode; Always ask isn't. On Team and Enterprise plans, owners control this for the organization.
 6. **Run one job end to end** and compare it with how your team does it today.
 7. **Share it.** When it works, your admin shares the plugin with your team.
 8. **Agencies:** set up each client separately, with that client's brand guide and accounts only.
