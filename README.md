@@ -1,3 +1,12 @@
+# Free AI skills and resources for marketing and sales
+
+Free skill packs, prompts and templates that go with Pedro Laboy's YouTube videos on AI in business.
+
+| Pack | Video | What's inside |
+|---|---|---|
+| [lead-scoring](lead-scoring/) | AI Lead Scoring and Qualification | Rubric template, scoring prompt, monthly check and the decision map |
+| [marketing-stack](plugins/marketing-stack/) | The Claude marketing stack | Five Claude skills for HubSpot, Canva, Meta and Salesforce (details below) |
+
 # Marketing stack skills for Claude
 
 Free skills for marketing teams that use Claude with HubSpot, Canva, Meta and Salesforce. They go with the YouTube video on the Claude marketing stack: skills, connectors, actions and plugins.
