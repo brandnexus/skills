@@ -4,6 +4,7 @@ Free skill packs, prompts and templates that go with Pedro Laboy's YouTube video
 
 | Pack | Video | What's inside |
 |---|---|---|
+| [speed-to-lead](speed-to-lead/) | AI Speed to Lead | First-reply prompt, lead router, rep brief, response-time goal template and the decision map |
 | [lead-scoring](lead-scoring/) | AI Lead Scoring and Qualification | Rubric template, scoring prompt, monthly check and the decision map |
 | [follow-up-emails](follow-up-emails/) | AI Sales Follow-Up Emails with Claude, ChatGPT or HubSpot | Prompt, voice sample sheet, four checks, call versions, a skill to upload and the decision map |
 | [ai-crm-decision-pack](ai-crm-decision-pack/) | AI CRM: keep it, switch or build your own | 20-deal check, scorecard, field rules, build brief with security checklist, pre-move checklist and the decision map |
