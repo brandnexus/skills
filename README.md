@@ -11,6 +11,7 @@ Free skill packs, prompts and templates that go with Pedro Laboy's YouTube video
 | [shopping-agents](shopping-agents/) | Your Next Customer Is an AI Agent | Decision map and the monthly agent shelf check with a log template |
 | [ai-crm-decision-pack](ai-crm-decision-pack/) | AI CRM: keep it, switch or build your own | 20-deal check, scorecard, field rules, build brief with security checklist, pre-move checklist and the decision map |
 | [competitor-watch](competitor-watch/) | How to Track Competitors with a ChatGPT Dot | Copyable brief, page list, limits and rules, report template, who-needs-to-know sheet and the decision map |
+| [ai-sdr-buyers-pack](ai-sdr-buyers-pack/) | AI SDR Buyer's Guide | Readiness check, ten-account test, contract questions, cost worksheet, pilot scorecard and the decision map |
 | [marketing-stack](plugins/marketing-stack/) | The Claude marketing stack | Five Claude skills for HubSpot, Canva, Meta and Salesforce (details below) |
 
 # Marketing stack skills for Claude
